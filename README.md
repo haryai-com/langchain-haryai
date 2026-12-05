@@ -1,6 +1,6 @@
 # langchain-haryai
 
-LangChain chat model for [HaryAI](https://haryai.com/en?utm_source=github&utm_medium=readme&utm_campaign=langchain-haryai), which sells DeepSeek and MiniMax chat models at up to 55% off their official prices. You pay per token from one balance, and the model ids are the vendors' own.
+LangChain chat model for [HaryAI](https://haryai.com/en?utm_source=github&utm_medium=readme&utm_campaign=langchain-haryai), which sells DeepSeek, MiniMax and Anthropic chat models at up to 55% off their official prices. You pay per token from one balance, and the model ids are the vendors' own.
 
 ## Install
 
@@ -55,6 +55,10 @@ Prices in US dollars as of 2026-12-05. DeepSeek's official price shown is its pe
 | `deepseek-flash` | DeepSeek V4.1 Flash | 1M | yes | $0.135 (official $0.3) | $0.54 (official $1.2) | 55% |
 | `deepseek-v4-pro` | DeepSeek V4 Pro | 1M | no | $0.594 (official $1.32) | $1.782 (official $3.96) | 55% |
 | `MiniMax-M4` | MiniMax M4 | 1M | yes | $0.704 (official $0.8) | $2.728 (official $3.1) | 12% |
+| `claude-opus-5-5` | Claude Opus 5.5 | 1M | yes | $3.2 (official $4) | $16 (official $20) | 20% |
+| `claude-fable-5-2` | Claude Fable 5.2 | 1M | yes | $6.4 (official $8) | $32 (official $40) | 20% |
+| `claude-sonnet-5-5` | Claude Sonnet 5.5 | 1M | yes | $1.6 (official $2) | $8 (official $10) | 20% |
+| `claude-haiku-5-5` | Claude Haiku 5.5 | 1M | yes | $0.08 (official $0.1) | $0.4 (official $0.5) | 20% |
 
 `langchain_haryai.MODELS` has the same ids, as of the installed release.
 

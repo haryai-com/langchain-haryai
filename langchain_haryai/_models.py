@@ -12,6 +12,10 @@ MODELS = [
     {"id": "deepseek-flash", "name": "DeepSeek V4.1 Flash", "image_input": True},
     {"id": "deepseek-v4-pro", "name": "DeepSeek V4 Pro", "image_input": False},
     {"id": "MiniMax-M4", "name": "MiniMax M4", "image_input": True},
+    {"id": "claude-opus-5-5", "name": "Claude Opus 5.5", "image_input": True},
+    {"id": "claude-fable-5-2", "name": "Claude Fable 5.2", "image_input": True},
+    {"id": "claude-sonnet-5-5", "name": "Claude Sonnet 5.5", "image_input": True},
+    {"id": "claude-haiku-5-5", "name": "Claude Haiku 5.5", "image_input": True},
 ]
 
 DEFAULT_MODEL = MODELS[0]["id"]
