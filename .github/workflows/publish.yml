@@ -1,0 +1,24 @@
+# Publishes to PyPI when a tag vX.Y.Z is pushed, through PyPI's trusted
+# publishing (no token stored here). The tag must match pyproject's version.
+name: publish
+
+on:
+  push:
+    tags: ["v*"]
+
+jobs:
+  pypi:
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Tag matches version
+        run: test "v$(grep -m1 '^version' pyproject.toml | cut -d'"' -f2)" = "$GITHUB_REF_NAME"
+      - run: uv sync --group test -p 3.12
+      - run: uv run pytest tests/unit_tests --disable-socket --allow-unix-socket
+      - run: uv build
+      - run: uv publish --trusted-publishing always
