@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "langchain-haryai"
-version = "0.1.0"
+version = "0.1.1"
 description = "LangChain chat model for HaryAI, the model store for builders, AI filmmakers and dreamers: chat models below their official prices"
 readme = "README.md"
 license = "MIT"
