@@ -1,6 +1,6 @@
 # langchain-haryai
 
-LangChain chat model for [HaryAI](https://haryai.com/en?utm_source=github&utm_medium=readme&utm_campaign=langchain-haryai), which sells DeepSeek, MiniMax and Anthropic chat models at up to 55% off their official prices. You pay per token, and the model ids are the vendors' own. HaryAI is the model store for builders, AI filmmakers and dreamers, and sells video and image models too.
+LangChain chat model for [HaryAI](https://haryai.com/en?utm_source=github&utm_medium=readme&utm_campaign=langchain-haryai), which sells DeepSeek, MiniMax, Anthropic and OpenAI chat models at up to 55% off their official prices. You pay per token, and the model ids are the vendors' own. HaryAI is the model store for builders, AI filmmakers and dreamers, and sells video and image models too.
 
 ## Install
 
@@ -48,7 +48,7 @@ The models think before they answer. The reasoning text is in `message.additiona
 
 ## Models
 
-Prices in US dollars as of 2026-12-08. DeepSeek's official price shown is its peak price; HaryAI charges the same price at every hour. The current list and prices are at [haryai.com/models.json](https://haryai.com/models.json) and on the [pricing page](https://haryai.com/en/pricing?utm_source=github&utm_medium=readme&utm_campaign=langchain-haryai).
+Prices in US dollars as of 2026-12-09. DeepSeek's official price shown is its peak price; HaryAI charges the same price at every hour. The current list and prices are at [haryai.com/models.json](https://haryai.com/models.json) and on the [pricing page](https://haryai.com/en/pricing?utm_source=github&utm_medium=readme&utm_campaign=langchain-haryai).
 
 | Model id | Model | Context | Images in | Input, per 1M tokens | Output, per 1M tokens | Off the official price |
 |---|---|---|---|---|---|---|
@@ -59,6 +59,10 @@ Prices in US dollars as of 2026-12-08. DeepSeek's official price shown is its pe
 | `claude-fable-5-2` | Claude Fable 5.2 | 1M | yes | $6.4 (official $8) | $32 (official $40) | 20% |
 | `claude-sonnet-5-5` | Claude Sonnet 5.5 | 1M | yes | $1.6 (official $2) | $8 (official $10) | 20% |
 | `claude-haiku-5-5` | Claude Haiku 5.5 | 1M | yes | $0.08 (official $0.1) | $0.4 (official $0.5) | 20% |
+| `gpt-6.2-sol` | GPT-6.2 Sol | 1M | yes | $1.4 (official $2) | $7 (official $10) | 30% |
+| `gpt-6.2-astra` | GPT-6.2 Astra | 1M | yes | $5.6 (official $8) | $28 (official $40) | 30% |
+| `gpt-6.1-terra` | GPT-6.1 Terra | 1M | yes | $0.7 (official $1) | $3.5 (official $5) | 30% |
+| `gpt-6-luna` | GPT-6 Luna | 1M | yes | $0.07 (official $0.1) | $0.35 (official $0.5) | 30% |
 
 `langchain_haryai.MODELS` has the same ids, as of the installed release.
 

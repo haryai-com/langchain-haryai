@@ -1,6 +1,6 @@
 """HaryAI's API address and chat models as of this release.
 
-Generated from HaryAI's site source on 2026-12-08 by haryai-geo/build/
+Generated from HaryAI's site source on 2026-12-09 by haryai-geo/build/
 langchain-haryai.mts; don't edit. The current list is at
 https://haryai.com/models.json.
 """
@@ -16,6 +16,10 @@ MODELS = [
     {"id": "claude-fable-5-2", "name": "Claude Fable 5.2", "image_input": True},
     {"id": "claude-sonnet-5-5", "name": "Claude Sonnet 5.5", "image_input": True},
     {"id": "claude-haiku-5-5", "name": "Claude Haiku 5.5", "image_input": True},
+    {"id": "gpt-6.2-sol", "name": "GPT-6.2 Sol", "image_input": True},
+    {"id": "gpt-6.2-astra", "name": "GPT-6.2 Astra", "image_input": True},
+    {"id": "gpt-6.1-terra", "name": "GPT-6.1 Terra", "image_input": True},
+    {"id": "gpt-6-luna", "name": "GPT-6 Luna", "image_input": True},
 ]
 
 DEFAULT_MODEL = MODELS[0]["id"]
