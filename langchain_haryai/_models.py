@@ -1,6 +1,6 @@
 """HaryAI's API address and chat models as of this release.
 
-Generated from HaryAI's site source on 2026-12-09 by haryai-geo/build/
+Generated from HaryAI's site source on 2026-12-11 by haryai-geo/build/
 langchain-haryai.mts; don't edit. The current list is at
 https://haryai.com/models.json.
 """

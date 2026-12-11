@@ -48,7 +48,7 @@ The models think before they answer. The reasoning text is in `message.additiona
 
 ## Models
 
-Prices in US dollars as of 2026-12-09. DeepSeek's official price shown is its peak price; HaryAI charges the same price at every hour. The current list and prices are at [haryai.com/models.json](https://haryai.com/models.json) and on the [pricing page](https://haryai.com/en/pricing?utm_source=github&utm_medium=readme&utm_campaign=langchain-haryai).
+Prices in US dollars as of 2026-12-11. DeepSeek's official price shown is its peak price; HaryAI charges the same price at every hour. The current list and prices are at [haryai.com/models.json](https://haryai.com/models.json) and on the [pricing page](https://haryai.com/en/pricing?utm_source=github&utm_medium=readme&utm_campaign=langchain-haryai).
 
 | Model id | Model | Context | Images in | Input, per 1M tokens | Output, per 1M tokens | Off the official price |
 |---|---|---|---|---|---|---|
