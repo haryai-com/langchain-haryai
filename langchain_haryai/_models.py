@@ -11,7 +11,11 @@ API_KEY_ENV = "HARYAI_API_KEY"
 MODELS = [
     {"id": "deepseek-flash", "name": "DeepSeek V4.1 Flash 1017", "image_input": True},
     {"id": "deepseek-v4-pro", "name": "DeepSeek V4 Pro", "image_input": False},
-    {"id": "deepseek-v4.1-flash-1214", "name": "DeepSeek V4.1 Flash 1214", "image_input": True},
+    {
+        "id": "deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "image_input": True,
+    },
     {"id": "MiniMax-M4", "name": "MiniMax M4", "image_input": True},
     {"id": "claude-opus-5-5", "name": "Claude Opus 5.5", "image_input": True},
     {"id": "claude-fable-5-2", "name": "Claude Fable 5.2", "image_input": True},
