@@ -48,7 +48,7 @@ The models think before they answer. The reasoning text is in `message.additiona
 
 ## Models
 
-Prices in US dollars as of 2026-12-15. DeepSeek prices shown are peak rates. Both Flash versions cost half as much outside Monday to Friday 01:00–04:00 and 06:00–10:00 UTC. The current list and prices are at [haryai.com/models.json](https://haryai.com/models.json) and on the [pricing page](https://haryai.com/en/pricing?utm_source=github&utm_medium=readme&utm_campaign=langchain-haryai).
+Prices in US dollars as of 2026-12-16. DeepSeek prices shown are peak rates. Both Flash versions cost half as much outside Monday to Friday 01:00–04:00 and 06:00–10:00 UTC. The current list and prices are at [haryai.com/models.json](https://haryai.com/models.json) and on the [pricing page](https://haryai.com/en/pricing?utm_source=github&utm_medium=readme&utm_campaign=langchain-haryai).
 
 | Model id | Model | Context | Images in | Input, per 1M tokens | Output, per 1M tokens | Off the official price |
 |---|---|---|---|---|---|---|
