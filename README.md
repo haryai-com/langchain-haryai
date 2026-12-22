@@ -48,7 +48,7 @@ The models think before they answer. The reasoning text is in `message.additiona
 
 ## Models
 
-Prices in US dollars as of 2026-12-16. DeepSeek prices shown are peak rates. Both Flash versions cost half as much outside Monday to Friday 01:00–04:00 and 06:00–10:00 UTC. The current list and prices are at [haryai.com/models.json](https://haryai.com/models.json) and on the [pricing page](https://haryai.com/en/pricing?utm_source=github&utm_medium=readme&utm_campaign=langchain-haryai).
+Prices in US dollars as of 2026-12-22. DeepSeek prices shown are peak rates. Both Flash versions cost half as much outside Monday to Friday 01:00–04:00 and 06:00–10:00 UTC. The current list and prices are at [haryai.com/models.json](https://haryai.com/models.json) and on the [pricing page](https://haryai.com/en/pricing?utm_source=github&utm_medium=readme&utm_campaign=langchain-haryai).
 
 | Model id | Model | Context | Images in | Input, per 1M tokens | Output, per 1M tokens | Off the official price |
 |---|---|---|---|---|---|---|
@@ -56,8 +56,10 @@ Prices in US dollars as of 2026-12-16. DeepSeek prices shown are peak rates. Bot
 | `deepseek-v4-pro` | DeepSeek V4 Pro | 1M | no | $0.594 (official $1.32) | $1.782 (official $3.96) | 55% |
 | `deepseek-v4.1-flash-1214` | DeepSeek V4.1 Flash 1214 | 1M | yes | $0.18 (official $0.3) | $0.72 (official $1.2) | 40% |
 | `MiniMax-M4` | MiniMax M4 | 1M | yes | $0.704 (official $0.8) | $2.728 (official $3.1) | 12% |
+| `claude-opus-5-6` | Claude Opus 5.6 | 1M | yes | $3.2 (official $4) | $16 (official $20) | 20% |
 | `claude-opus-5-5` | Claude Opus 5.5 | 1M | yes | $3.2 (official $4) | $16 (official $20) | 20% |
 | `claude-fable-5-2` | Claude Fable 5.2 | 1M | yes | $6.4 (official $8) | $32 (official $40) | 20% |
+| `claude-sonnet-5-6` | Claude Sonnet 5.6 | 1M | yes | $1.6 (official $2) | $8 (official $10) | 20% |
 | `claude-sonnet-5-5` | Claude Sonnet 5.5 | 1M | yes | $1.6 (official $2) | $8 (official $10) | 20% |
 | `claude-haiku-5-5` | Claude Haiku 5.5 | 1M | yes | $0.08 (official $0.1) | $0.4 (official $0.5) | 20% |
 | `gpt-6.2-sol` | GPT-6.2 Sol | 1M | yes | $1.4 (official $2) | $7 (official $10) | 30% |
