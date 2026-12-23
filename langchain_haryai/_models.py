@@ -1,6 +1,6 @@
 """HaryAI's API address and chat models as of this release.
 
-Generated from HaryAI's site source on 2026-12-22 by haryai-geo/build/
+Generated from HaryAI's site source on 2026-12-23 by haryai-geo/build/
 langchain-haryai.mts; don't edit. The current list is at
 https://haryai.com/models.json.
 """
@@ -9,13 +9,8 @@ BASE_URL = "https://api.haryai.com/v1"
 API_KEY_ENV = "HARYAI_API_KEY"
 
 MODELS = [
-    {"id": "deepseek-flash", "name": "DeepSeek V4.1 Flash 1017", "image_input": True},
+    {"id": "deepseek-flash", "name": "DeepSeek V4.1 Flash", "image_input": True},
     {"id": "deepseek-v4-pro", "name": "DeepSeek V4 Pro", "image_input": False},
-    {
-        "id": "deepseek-v4.1-flash-1214",
-        "name": "DeepSeek V4.1 Flash 1214",
-        "image_input": True,
-    },
     {"id": "MiniMax-M4", "name": "MiniMax M4", "image_input": True},
     {"id": "claude-opus-5-6", "name": "Claude Opus 5.6", "image_input": True},
     {"id": "claude-opus-5-5", "name": "Claude Opus 5.5", "image_input": True},
