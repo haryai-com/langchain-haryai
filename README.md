@@ -62,6 +62,7 @@ Prices in US dollars as of 2026-12-23. DeepSeek prices shown are peak rates. V4.
 | `claude-sonnet-5-5` | Claude Sonnet 5.5 | 1M | yes | $1.6 (official $2) | $8 (official $10) | 20% |
 | `claude-haiku-5-5` | Claude Haiku 5.5 | 1M | yes | $0.08 (official $0.1) | $0.4 (official $0.5) | 20% |
 | `gpt-6.2-sol` | GPT-6.2 Sol | 1M | yes | $1.4 (official $2) | $7 (official $10) | 30% |
+| `gpt-6.3-astra` | GPT-6.3 Astra | 1M | yes | $5.6 (official $8) | $28 (official $40) | 30% |
 | `gpt-6.2-astra` | GPT-6.2 Astra | 1M | yes | $5.6 (official $8) | $28 (official $40) | 30% |
 | `gpt-6.1-terra` | GPT-6.1 Terra | 1M | yes | $0.7 (official $1) | $3.5 (official $5) | 30% |
 | `gpt-6-luna` | GPT-6 Luna | 1M | yes | $0.07 (official $0.1) | $0.35 (official $0.5) | 30% |
