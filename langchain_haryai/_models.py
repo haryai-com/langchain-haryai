@@ -12,6 +12,7 @@ MODELS = [
     {"id": "deepseek-flash", "name": "DeepSeek V4.1 Flash", "image_input": True},
     {"id": "deepseek-v4-pro", "name": "DeepSeek V4 Pro", "image_input": False},
     {"id": "MiniMax-M4", "name": "MiniMax M4", "image_input": True},
+    {"id": "kimi-k3.1-pro", "name": "Kimi K3.1 Pro", "image_input": True},
     {"id": "claude-opus-5-6", "name": "Claude Opus 5.6", "image_input": True},
     {"id": "claude-opus-5-5", "name": "Claude Opus 5.5", "image_input": True},
     {"id": "claude-fable-5-2", "name": "Claude Fable 5.2", "image_input": True},

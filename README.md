@@ -1,6 +1,6 @@
 # langchain-haryai
 
-LangChain chat model for [HaryAI](https://haryai.com/en?utm_source=github&utm_medium=readme&utm_campaign=langchain-haryai), which sells DeepSeek, MiniMax, Anthropic and OpenAI chat models at up to 55% off their official prices. You pay per token, and the model ids are the vendors' own. HaryAI is the model store for builders, AI filmmakers and dreamers, and sells video and image models too.
+LangChain chat model for [HaryAI](https://haryai.com/en?utm_source=github&utm_medium=readme&utm_campaign=langchain-haryai), which sells DeepSeek, MiniMax, Kimi, Anthropic and OpenAI chat models at up to 55% off their official prices. You pay per token, and the model ids are the vendors' own. HaryAI is the model store for builders, AI filmmakers and dreamers, and sells video and image models too.
 
 ## Install
 
@@ -55,6 +55,7 @@ Prices in US dollars as of 2026-12-23. DeepSeek prices shown are peak rates. V4.
 | `deepseek-flash` | DeepSeek V4.1 Flash | 1M | yes | $0.135 (official $0.3) | $0.54 (official $1.2) | 55% |
 | `deepseek-v4-pro` | DeepSeek V4 Pro | 1M | no | $0.594 (official $1.32) | $1.782 (official $3.96) | 55% |
 | `MiniMax-M4` | MiniMax M4 | 1M | yes | $0.704 (official $0.8) | $2.728 (official $3.1) | 12% |
+| `kimi-k3.1-pro` | Kimi K3.1 Pro | 1M | yes | $1.6 (official $2) | $8 (official $10) | 20% |
 | `claude-opus-5-6` | Claude Opus 5.6 | 1M | yes | $3.2 (official $4) | $16 (official $20) | 20% |
 | `claude-opus-5-5` | Claude Opus 5.5 | 1M | yes | $3.2 (official $4) | $16 (official $20) | 20% |
 | `claude-fable-5-2` | Claude Fable 5.2 | 1M | yes | $6.4 (official $8) | $32 (official $40) | 20% |
